@@ -53,6 +53,47 @@ footer{text-align:center;padding:25px;color:#7f8da5;font-size:13px}
 .stats,.grid{grid-template-columns:1fr}
 .section-title{font-size:27px}
 }
+  
+/* Professional Profile Photo */
+.hero {
+    position: relative;
+    padding: 110px 390px 90px 0;
+    min-height: 480px;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    right: 10px;
+    top: 75px;
+    width: 300px;
+    height: 360px;
+    background-image: url("vishal.jpg");
+    background-size: cover;
+    background-position: center 20%;
+    background-repeat: no-repeat;
+    border-radius: 18px;
+    border: 1px solid #25334b;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 700px) {
+    .hero {
+        padding: 75px 0 45px;
+        min-height: 0;
+    }
+
+    .hero::after {
+        position: relative;
+        display: block;
+        top: auto;
+        right: auto;
+        width: 220px;
+        height: 270px;
+        margin: 35px auto 0;
+    }
+}
+
 </style>
 </head>
 
